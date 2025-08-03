@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Home | Hiring Mine</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="./Assets/assets04.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header start  -->
+  <header class="navbar">
+    <div class="nav-logo">
+      <img src="./Assets/assets01.png" alt="Logo">
+    </div>
+
+    <nav class="nav-content">
+      <a href="#">About Us</a>
+      <a href="#">People</a>
+      <a href="#">Resume Checker</a>
+      <a href="#">Jobs</a>
+      <a href="#">Login</a>
+      <a href="#">Join Now</a>
+      <a href="#" class="post-job">Employee / Post Job</a>
+    </nav>
+
+    <div class="nav-right">
+      <i class="fa-solid fa-moon"></i>
+    </div>
+  </header>
+  <!-- header end -->
+
+  <!-- hero start -->
+  <h1 class="hero-text">Dig. Apply <br> Prepare Your Future</h1>
+  <p class="hero-subtext">
+    Hiring Mine connects employer and job seekers, where employers are the source of the resources and the job seeker
+    can find and apply for their targeted job.
+  </p>
+
+  <div class="input-wrapper">
+    <div class="container">
+      <div class="entryArea">
+        <div class="search-logo">
+          <img src="./Assets/UserVector-dcdef637.svg" alt="">
+          <input type="text" required>
+          <label class="labelline">Search job role or keyword</label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="button">
+    <button class="btn-job">Find Jobs</button>
+  </div>
+
+  <div class="popular-searches-section">
+    <h3>Popular Searches</h3>
+    <div class="search-tags">
+      <span>Software</span>
+      <span>Developer</span>
+      <span>Backend</span>
+      <span>React</span>
+      <span>Node</span>
+      <span>React Native</span>
+      <span>Flutter</span>
+      <span>UI/UX</span>
+      <span>Designer</span>
+      <span>Web</span>
+      <span>Marketing</span>
+      <span>Writer</span>
+    </div>
+  </div>
+  <br>
+  <br>
+
+  <section class="assistant-section">
+    <div class="hero">
+      <h1 class="hero-title">
+        Find top-notch candidates by <br />chatting with your AI agent.
+      </h1>
+    </div>
+
+    <div class="assistant-card">
+      <div class="assistant-header">
+        <div class="assistant-icon"><i class="fa-solid fa-robot"></i></div>
+        <div class="assistant-title">AI Talent Assistant</div>
+      </div>
+
+      <div class="chat-window" id="chatWindow" aria-label="Chat window">
+        <div class="message ai">
+          <div class="bubble">
+            <div class="emoji">👋</div>
+            <div class="text">
+              Hello! I'm your AI Assistant. I can help you find the best talent for your team.
+            </div>
+          </div>
+        </div>
+        <!-- user & ai messages will be injected here -->
+      </div>
+
+      <div class="chat-input-wrapper">
+        <div class="input-inner">
+          <input type="text" id="userInput" placeholder="Type your text..." aria-label="Type your text" />
+          <button id="sendBtn" aria-label="Send message"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <div class="assistant-image">
+
+  </div>
+<!-- job section -->
+ <section class="jobs-carousel">
+  <div class="section-header">
+    <h3><span>Latest And Top</span> Job Openings</h3>
+  </div>
+
+  <div class="carousel-wrapper">
+    <button class="nav-btn prev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+    <div class="cards-container" id="cardsContainer">
+      <!-- Job card example 1 -->
+      <div class="job-card">
+        <div class="job-header">
+          <div class="company">Anonymous</div>
+          
+        </div>
+        <div class="job-title">Quantity Surveyor, Planning <br> & Scheduling Engineer</div>
+        <div class="salary">RS 250000 - 400000</div>
+        <div class="badge">ATS ✅</div>
+        <div class="card-top-right">
+          <img src="./Assets/assets04.png" alt="logo" />
+        </div>
+        <div class="job-footer">
+          <div class="meta">
+            <div class="location">Islamabad, Pakistan</div>
+            <div class="time">11 hours ago</div>
+          </div>
+          <div class="posted">
+            <div class="views">5 views</div>
+            <div class="by">posted by <a href="#">Hasan</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job card example 2 -->
+      <div class="job-card">
+        <div class="job-header">
+          <div class="company">Anonymous</div>
+        </div>
+        <div class="job-title">Frontend Developer</div>
+        <div class="salary">RS 120000 - 180000</div>
+        <div class="badge">ATS ✅</div>
+        <div class="card-top-right">
+          <img src="./Assets/assets04.png" alt="logo" />
+        </div>
+        <div class="job-footer">
+          <div class="meta">
+            <div class="location">Lahore, Pakistan</div>
+            <div class="time">8 hours ago</div>
+            
+          </div>
+          <div class="posted">
+            <div class="views">12 views</div>
+            <div class="by">posted by <a href="#">Amina</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job card example 3 -->
+      <div class="job-card">
+        <div class="job-header">
+          <div class="company">Anonymous</div>
+        </div>
+        <div class="job-title">CSR - Tech Support</div>
+        <div class="salary">RS 250000 - 400000</div>
+                  <div class="badge">ATS ✅</div>
+        <div class="card-top-right">
+          <img src="./Assets/assets04.png" alt="logo" />
+        </div>
+        <div class="job-footer">
+          <div class="meta">
+            <div class="location">Canada</div>
+            <div class="time">9 hours ago</div>
+            
+          </div>
+          <div class="posted">
+            <div class="views">19 views</div>
+            <div class="by">posted by <a href="#">Sufiyan</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job card example 4 -->
+      <div class="job-card">
+        <div class="job-header">
+          <div class="company">Anonymous</div>
+        </div>
+        <div class="job-title">General Manager</div>
+        <div class="salary">RS 900000 - 1000000</div>
+                  <div class="badge">ATS ✅</div>
+
+        <div class="card-top-right">
+          <img src="./Assets/assets04.png" alt="logo" />
+        </div>
+        <div class="job-footer">
+          <div class="meta">
+            <div class="location">Karachi, Pakistan</div>
+            <div class="time">10 hours ago</div>
+          </div>
+          <div class="posted">
+            <div class="views">34 views</div>
+            <div class="by">posted by <a href="#">Hammad</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job card example 5 -->
+      <div class="job-card">
+        <div class="job-header">
+          <div class="company">Anonymous</div>
+        </div>
+        <div class="job-title">Project Architect</div>
+        <div class="salary">RS 450000 - 550000</div>
+        <div class="badge">ATS ✅</div>
+        <div class="card-top-right">
+          <img src="./Assets/assets04.png" alt="logo" />
+        </div>
+        <div class="job-footer">
+          <div class="meta">
+            <div class="location">America</div>
+                        <div class="time">11 hours ago</div>
+
+          </div>
+          <div class="posted">
+                        <div class="views">6 views</div>
+            <div class="by">posted by <a href="#">Ayan</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="nav-btn next" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+</section>
+
+<!-- Wall of Love Section -->
+<section class="wall-of-love">
+  <div class="wrapper">
+    <h2 class="title"><span>The Wall</span>  of Love</h2>
+    <div class="cards-grid">
+      <!-- testimonial card template -->
+      <div class="testimonial-card">
+        <div class="card-header">
+          <div class="avatar">A</div>
+          <div class="info">
+            <div class="name">Anonymous</div>
+            <div class="role">Product</div>
+          </div>
+        </div>
+        <div class="quote">
+          Received great product insights that helped pivot my startup’s direction.
+        </div>
+        <div class="screenshot">
+          <img src="./Assets/assets05.jpeg" alt="chat screenshot">
+        </div>
+      </div>
+
+      <!-- duplicate cards -->
+      <div class="testimonial-card">
+        <div class="card-header">
+          <div class="avatar">A</div>
+          <div class="info">
+            <div class="name">Anonymous</div>
+            <div class="role">Resume Review</div>
+          </div>
+        </div>
+        <div class="quote">
+          The resume expert helped me make my profile stand out to top employers.
+        </div>
+        <div class="screenshot">
+          <img src="./Assets/assets06.jpeg" alt="chat screenshot">
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="card-header">
+          <div class="avatar">A</div>
+          <div class="info">
+            <div class="name">Anonymous</div>
+            <div class="role">Product</div>
+          </div>
+        </div>
+        <div class="quote">
+          Received great product insights that helped pivot my startup’s direction.
+        </div>
+        <div class="screenshot">
+          <img src="./Assets/assets07.jpeg" alt="chat screenshot">
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="card-header">
+          <div class="avatar">A</div>
+          <div class="info">
+            <div class="name">Anonymous</div>
+            <div class="role">Resume Review</div>
+          </div>
+        </div>
+        <div class="quote">
+          The resume expert helped me make my profile stand out to top employers.
+        </div>
+        <div class="screenshot">
+          <img src="./Assets/assets06.jpeg" alt="chat screenshot">
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="card-header">
+          <div class="avatar">A</div>
+          <div class="info">
+            <div class="name">Anonymous</div>
+            <div class="role">Product</div>
+          </div>
+        </div>
+        <div class="quote">
+          Received great product insights that helped pivot my startup’s direction.
+        </div>
+        <div class="screenshot">
+          <img src="./Assets/assets07.jpeg" alt="chat screenshot">
+        </div>
+      </div> 
+
+
+      <div class="testimonial-card">
+        <div class="card-header">
+          <div class="avatar">A</div>
+          <div class="info">
+            <div class="name">Anonymous</div>
+            <div class="role">Resume Review</div>
+          </div>
+        </div>
+        <div class="quote">
+          The resume expert helped me make my profile stand out to top employers.
+        </div>
+        <div class="screenshot">
+          <img src="./Assets/assets05.jpeg" alt="chat screenshot">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ <!-- Get Hired In 4 Quick Easy Steps -->
+<section class="hire-steps">
+  <div class="inner">
+    <div class="heading-wrapper">
+      <h1 class="main-title">
+        Get Hired In 4 <span class="highlight">Quick Easy Steps</span>
+      </h1>
+      <p class="subtext">
+        The quickest and the most effective way to get hired by the top firm.
+      </p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="icon">
+          <!-- account icon -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3 class="step-title">Create an Account</h3>
+        <p class="step-desc">
+          Join our vibrant community. Create your account and unlock boundless opportunities.
+        </p>
+      </div>
+
+      <div class="step-card">
+        <div class="icon">
+          <!-- search icon -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M15.5 14h-.79l-.28-.27a6.471 6.471 0 001.48-5.34C15.14 5.01 12.13 2 8.57 2S2 5.01 2 8.57 5.01 15.14 8.57 15.14c1.61 0 3.09-.59 4.23-1.56l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6.93 0C6.14 14 4 11.86 4 8.57S6.14 3.14 9.57 3.14 15.14 5.28 15.14 8.57 13 14 9.57 14z" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3 class="step-title">Search a Job</h3>
+        <p class="step-desc">
+          Discover your ideal job. Our intuitive search feature makes job hunting effortless.
+        </p>
+      </div>
+
+      <div class="step-card">
+        <div class="icon">
+          <!-- upload icon -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 20h14v-2H5v2zm7-18L5.33 9h3.84v4h6.66v-4h3.84L12 2z" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3 class="step-title">Upload CV/Resume</h3>
+        <p class="step-desc">
+          Showcase your expertise. Upload your CV or resume and stand out to employers.
+        </p>
+      </div>
+
+      <div class="step-card">
+        <div class="icon">
+          <!-- briefcase icon -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M10 2H14V4H19C20.1 4 21 4.9 21 6V18C21 19.1 20.1 20 19 20H5C3.9 20 3 19.1 3 18V6C3 4.9 3.9 4 5 4H10V2ZM5 6V8H19V6H5ZM5 18H19V10H5V18Z" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3 class="step-title">Get a Job</h3>
+        <p class="step-desc">
+          Achieve your career goals. Apply for jobs and embark on your next adventure.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Find Your Dream Job / image showcase section -->
+<section class="dream-vip">
+  <div class="vip-inner">
+    <div class="vip-text">
+      <h1 class="vip-title">
+        Find Your Dream Job <span class="highlight">Super Fast Ever.</span>
+      </h1>
+      <p class="vip-sub">
+        We are here to help jobseekers connect with organizer and companies. We provide the best opportunities to professional people.
+      </p>
+    </div>
+    <div class="vip-image-wrapper">
+      <div class="image-glow"></div>
+      <img src="./Assets/assets08.webp" alt="Showcase" class="vip-image" />
+    </div>
+  </div>
+</section>
+
+
+<!-- our top profiles -->
+ <section class="top-profiles">
+  <div class="inner">
+    <h2 class="heading"><span>Our Top</span> Profiles</h2>
+    <p class="desc">
+      Explore a curated selection of the most talented and skilled professionals from diverse industries. We connect top-tier individuals with companies seeking exceptional expertise to achieve their goals.
+    </p>
+
+    <!-- first row -->
+    <div class="profiles-row">
+      <div class="profile-pill">
+        <div class="avatar"><img src="./Assets/assets11.jpg" alt="Anonymous"></div>
+        <div class="content">
+          <div class="quote">
+            Job Applications quite fun <span class="quote-mark">”</span>
+          </div>
+        </div>
+      </div>
+      <div class="profile-pill">
+        <div class="avatar"><img src="./Assets/assets09.jpg" alt="User"></div>
+        <div class="content">
+          <div class="quote">
+            Game Changer <span class="quote-mark">”</span>
+          </div>
+        </div>
+      </div>
+      <div class="profile-pill">
+        <div class="avatar"><img src="./Assets/assets10.png" alt="User"></div>
+        <div class="content">
+          <div class="quote">
+            AI Tool made it a breeze <span class="quote-mark">”</span>
+          </div>
+        </div>
+      </div>
+      <div class="profile-pill">
+        <div class="avatar"><img src="./Assets/assets14.png" alt="User"></div>
+        <div class="content">
+          <div class="quote">
+            Is like magic <span class="quote-mark">”</span>
+          </div>
+        </div>
+      </div>
+      <!-- duplicate or more pills -->
+    </div>
+
+    <!-- second row -->
+    <div class="profiles-row">
+      <div class="profile-pill">
+        <div class="avatar"><img src="./Assets/assets13.png" alt="Anonymous"></div>
+        <div class="content">
+          <div class="quote">
+            Hello job Offers <span class="quote-mark">”</span>
+          </div>
+        </div>
+      </div>
+      <div class="profile-pill">
+        <div class="avatar"><img src="./Assets/assets15.jpg" alt="User"></div>
+        <div class="content">
+          <div class="quote">
+            AI tool made it a breeze <span class="quote-mark">”</span>
+          </div>
+        </div>
+      </div>
+      <div class="profile-pill">
+        <div class="avatar"><img src="./Assets/assets16.jpg" alt="User"></div>
+        <div class="content">
+          <div class="quote">
+            is like magic! <span class="quote-mark">”</span>
+          </div>
+        </div>
+      </div>
+      <div class="profile-pill">
+        <div class="avatar"><img src="./Assets/assets17.jpg" alt="User"></div>
+        <div class="content">
+          <div class="quote">
+            Game Changer <span class="quote-mark">”</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- countless career section  -->
+
+<!-- ====== Countless Career Options ====== -->
+<section class="career-options">
+  <div class="wrapper">
+    <div class="heading">
+      <h2 class="title">
+        <span class="gradient-text">Countless Career Options</span> Are Waiting For You To Explore
+      </h2>
+    </div>
+    <p class="description">
+      Explore curated categories and connect with opportunities that match your skills. Find the right path and get hired faster.
+    </p>
+
+    <div class="cards-grid">
+      <div class="option-card">
+        <div class="icon">
+          <!-- simple SVG icon -->
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 8H16V16H8V8Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="info">
+          <div class="name">Marketing &amp; Sales</div>
+          <div class="jobs-count">835 Jobs</div>
+        </div>
+      </div>
+
+      <div class="option-card">
+        <div class="icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="info">
+          <div class="name">Development</div>
+          <div class="jobs-count">573 Jobs</div>
+        </div>
+      </div>
+
+      <div class="option-card">
+        <div class="icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 12H16" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 8V16" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="info">
+          <div class="name">Art &amp; Illustration</div>
+          <div class="jobs-count">252 Jobs</div>
+        </div>
+      </div>
+
+      <div class="option-card">
+        <div class="icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 8H16V12H8V8Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 14H16V16H8V14Z" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="info">
+          <div class="name">Management</div>
+          <div class="jobs-count">119 Jobs</div>
+        </div>
+      </div>
+
+      <div class="option-card">
+        <div class="icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+            <path d="M7 9H17V11H7V9Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M7 13H17V15H7V13Z" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="info">
+          <div class="name">Animation</div>
+          <div class="jobs-count">119 Jobs</div>
+        </div>
+      </div>
+
+      <div class="option-card">
+        <div class="icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="2" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="info">
+          <div class="name">Information Tech</div>
+          <div class="jobs-count">117 Jobs</div>
+        </div>
+      </div>
+
+      <div class="option-card">
+        <div class="icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 8H16V12H8V8Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 14H16V16H8V14Z" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="info">
+          <div class="name">HR &amp; Finance</div>
+          <div class="jobs-count">103 Jobs</div>
+        </div>
+      </div>
+
+      <div class="option-card">
+        <div class="icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 10H16V14H8V10Z" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="info">
+          <div class="name">Content Creation and Editing</div>
+          <div class="jobs-count">79 Jobs</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="view-all-wrapper">
+      <a href="https://www.hiringmine.com/categories" class="view-all">View All</a>
+    </div>
+  </div>
+</section>
+
+<!-- Two-Column Section Start -->
+  <section class="features-section">
+    <div class="container2">
+      <!-- Left Column -->
+      <div class="column column-left">
+        <img src="./Assets/assets20.png" alt="Illustration: people connecting online">
+        <h2>Connect With People<br><span class="accent">Who Can Help</span></h2>
+      </div>
+
+      <!-- Divider -->
+      <div class="divider" aria-hidden="true"></div>
+
+      <!-- Right Column -->
+      <div class="column column-right">
+        <img src="./Assets/assets21.png" alt="Illustration: posting a job for others to see">
+        <h2><span class="accent">Post Your Job</span><br>For People To See</h2>
+      </div>
+    </div>
+  </section>
+  <!-- Two-Column Section End --> 
+
+
+  <footer class="footer">
+  <div class="footer-top">
+    <!-- Left Column -->
+    <div class="footer-left">
+      <img src="./Assets/assets22.png" alt="HiringMine Logo" class="footer-logo">
+      <p class="footer-built">Built with ❤️ in Pakistan for the World.</p>
+      <p class="footer-desc">
+        HiringMine bridges top talent and visionary companies through a smart, streamlined platform.
+        Empowering candidates to shine, and employers to hire better — faster.
+        Your next opportunity, powered by technology and trust.
+      </p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/hiringmine/"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.whatsapp.com/channel/0029Va8SvCbGE56k75RMTJ0C"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/hiring_mine/"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/hiringmine-platform/posts/?feedView=all"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Right Column -->
+    <div class="footer-right">
+      <h4>Contact Us</h4>
+      <p class="footer-email"><i class="fa-solid fa-envelope"></i> portal.hiringmine@gmail.com</p>
+      <a href="https://www.hiringmine.com/">Life at HiringMine</a>
+      <a href="https://www.hiringmine.com/">About HiringMine</a>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="https://www.hiringmine.com/">Privacy Policy</a>
+      <a href="https://www.hiringmine.com/">Terms and Condition</a>
+    </div>
+    <p>Copyright Hiringmine 2025. All Rights Reserved</p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
